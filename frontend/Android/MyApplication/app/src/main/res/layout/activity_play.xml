@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#118659"
+    android:gravity="center"
+    android:padding="32dp">
+
+    <TextView
+        android:id="@+id/textViewGameName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Game Name"
+        android:textColor="#FFD700"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/textViewRiskLevel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Risk Level: -"
+        android:textColor="#ffffff"
+        android:textSize="16sp"
+        android:layout_marginBottom="4dp"/>
+
+    <TextView
+        android:id="@+id/textViewMinBet"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Min Bet: -"
+        android:textColor="#ffffff"
+        android:textSize="16sp"
+        android:layout_marginBottom="4dp"/>
+
+    <TextView
+        android:id="@+id/textViewMaxBet"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Max Bet: -"
+        android:textColor="#ffffff"
+        android:textSize="16sp"
+        android:layout_marginBottom="24dp"/>
+
+
+    <TextView
+        android:id="@+id/textViewCurrentBalance"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Your Balance: 100.00€"
+        android:textColor="#ffffff"
+        android:textSize="18sp"
+        android:layout_marginBottom="16dp"
+        android:background="#44000000"
+        android:padding="8dp"/>
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Place your bet:"
+        android:textColor="#ffffff"
+        android:textSize="16sp"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/editTextBet"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:hint="Enter amount"
+        android:textColorHint="#aaaaaa"
+        android:textColor="#ffffff"
+        android:inputType="numberDecimal"
+        android:gravity="center"
+        android:layout_marginBottom="24dp"/>
+
+    <Button
+        android:id="@+id/buttonPlayGame"
+        android:layout_width="280dp"
+        android:layout_height="56dp"
+        android:text="PLAY!"
+        android:textSize="18sp"
+        android:textColor="#1a1a2e"
+        android:backgroundTint="#FFD700"
+        android:stateListAnimator="@null"
+        android:layout_marginBottom="16dp"/>
+
+    <RatingBar
+        android:id="@+id/ratingBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:numStars="5"
+        android:stepSize="1"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:id="@+id/textViewResult"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"/>
+
+</LinearLayout>
